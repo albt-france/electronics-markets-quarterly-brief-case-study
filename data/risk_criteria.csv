@@ -1,0 +1,6 @@
+criterion,weight,score_1,score_2,score_3,score_4,score_5
+schedule,0.30,operating at plan,operating and ramping in stages,volume start >= 1 year away with no reported slip,one reported slip or pause,milestone reported missed and output delayed
+technology,0.20,mature node in volume,node already in volume at the same owner,leading node proven by the owner elsewhere,new node for the owner,first-of-a-kind node for a new entrant
+demand,0.20,output under long-term contracts,broad established customer base,AI-driven logic with concentrated demand,memory with price-led revenue,no confirmed volume customer
+funding,0.20,funded by a large profitable owner,large owner plus committed subsidy,,depends on further equity or subsidy rounds,no committed funding
+disruption_2026,0.10,no 2026 stoppage reported,,site stopped by an event in 2026,,

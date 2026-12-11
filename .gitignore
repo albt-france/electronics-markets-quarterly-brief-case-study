@@ -1,0 +1,6 @@
+__pycache__/
+data/output/_build/
+~$*.xlsx
+*.tmp
+.claude/
+CLAUDE.md

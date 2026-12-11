@@ -1,0 +1,6 @@
+id,schedule,technology,demand,funding,disruption_2026,rationale
+JASM1,1,1,2,1,3,Mature nodes at TSMC; broad customers; stopped 6 days by the July quake
+JASM2,4,3,3,2,3,Start moved to 2H 2028 and node changed; 3 nm proven by TSMC in Taiwan; site hit by the quake
+MU-HIR,3,2,4,2,1,Equipment 2H 2028; 1-gamma EUV already at Hiroshima; memory revenue is price-led (WSTS)
+RAP-IIM1,5,5,5,4,1,SRAM milestone reported missed; first 2 nm for a new entrant; no volume customer confirmed publicly
+KIO-K2,2,2,4,2,1,Operating in stages at about 50% utilisation; NAND price-led cycle; owner capex funded
